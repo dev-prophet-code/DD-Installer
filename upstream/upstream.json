@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "tested": {
     "tag": "v1.4.61",
     "tree_sha256": "c5410cff1f2df667d0fdd1af321c9f6d1a1b429d8221af236de054e594a52811"
   },
   "latest": {
-    "tag": "v1.4.78",
-    "tree_sha256": "bfa8acf063b44ea3d0f447089bc293b8b834eb5aa94f96251400876eee7a75cf"
+    "tag": "v1.4.79",
+    "tree_sha256": "770096265a9eef533c6e33a5b1506a3d68526df2bc8817376a6988ac5994378d"
   }
 }
